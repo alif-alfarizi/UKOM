@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+**/auth.json
+**/*.pem
+**/*.key
+
+**/node_modules/
+**/vendor/
+**/.gradle/
+**/build/
+**/dist/
+**/coverage/
+**/.idea/

@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Aero-Stride Pro",
+    "category": "Running",
+    "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCRPAOUHEaozi7pna_71GSZ3X_V1JQwYKos3KuiddOcQ63DICAgjgjcfFa1FY8h3ADE5tvxOMz2o53KI790-0927Nh1G4qTMySFgvJtfvvf-_Shu9nS4cSkiE4UYijieg-6shQhU0MHP-iyyS7Jdmyd7z4eNDd1wrFZyGiXxUlTPh-Q7PFdaQdJy6qLytQPCHifA8oHy_Xgh45Jdjsdq87sAdeRfbxSNBOnfYA4ueT1WU9JrwH1lB3o-nYnx6mme2fo1uxByi1vagQ",
+    "price": 120.0,
+    "oldPrice": 150.0,
+    "badge": "-20%",
+    "stock": 12
+  },
+  {
+    "id": 2,
+    "name": "Elite V-Jersey",
+    "category": "Football",
+    "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAOfjuz3bJjQU-HNnWHid4GSK8xxkQBLuwK-J6uN6Q6NSfDUzFYVU-xZVci2Fbh8-02ds3jSIwLD6Z58RgtV8Rs32BQQ_tFD3z_BeY-mchCOA0ASisKSqRDp8lOIy9bosye1x0h3VsLXfrRbmUjDu6nGSwVp3oWUG-25c9LTRElFBzwwLhYj7zuNqHFBw-wu8LyW0_TgEmAk-bV3MZw3adYh_vWIfZKR0V7NBeUDSHS6MOcnamm6QCgz3zO6emPBuOAaSNFNCJRlAk",
+    "price": 45.0,
+    "oldPrice": null,
+    "badge": "New",
+    "stock": 8
+  },
+  {
+    "id": 3,
+    "name": "Court Legend X",
+    "category": "Basketball",
+    "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuC5fhH7xZYlBRRpj7M3gQrwkkaCpGUz03reABrfz8hS5bFx9M1l87iPgJROWiRuChqP_Rh-GEQ1nwIaPxB6vUuhhuma4YQqj8kgDlE_DxiGSGQ9-WZ289-B0C7OCLckfjHf1lCAUVan5ZwRB1ZGWX4Yt7xVRKJaPQMJRjZBufvnpsNpj1wDMmwh13Xu8a0v_tvMFYEMTSy-3zUbplJ8tDpApLTvkSBJ3lT_rMTm0JzNLEEW0sGJGgTF_PykzoTidg7sHIRHTQ_bvCY",
+    "price": 85.0,
+    "oldPrice": 100.0,
+    "badge": "-15%",
+    "stock": 5
+  },
+  {
+    "id": 4,
+    "name": "Hydra-Core Flask",
+    "category": "Accessories",
+    "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAN-124OMfXUR3mR-_cMp_OXivrZs-UM8FFFizHZHQgCtD7aK3axAae-T3QiROA2R3f_9e8H1T65Xj3YcLu3YLMA7gSQJ6invYMJD_yNq6ZIsRB_LBxLDVqhW2RB0z2fc38CO-nggx9uLORsT-bKvedUBsYwuTnahRjbJPxZ1gLyMTLSyJuFBjhNN3XNyLAbwwOHCLZCxzmHxiHD9TytvcvpKdQ25opCynauWEGMKGtLwxjXVDiu35gbftDHh3W6yYys0kD7gMTUyU",
+    "price": 24.99,
+    "oldPrice": null,
+    "badge": null,
+    "stock": 20
+  }
+]
